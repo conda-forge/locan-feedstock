@@ -1,5 +1,5 @@
 {% set name = "locan" %}
-{% set version = "0.22.0" %}
+{% set version = "0.23.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/locan-{{ version }}.tar.gz
-  sha256: 43c9555457d82b889b50c325ba9d75157894cab166809859493abed46ea59647
+  sha256: 27587e63a3b7f72961139e934594bf914d2deea203ec39c82be49a5a3b94d3f7
 
 build:
   skip: true  # [py<39]
