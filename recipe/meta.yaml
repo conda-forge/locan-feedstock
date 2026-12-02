@@ -1,5 +1,5 @@
 {% set name = "locan" %}
-{% set version = "0.22.0" %}
+{% set version = "0.23.0" %}
 
 package:
   name: {{ name|lower }}
@@ -10,7 +10,7 @@ source:
   sha256: 43c9555457d82b889b50c325ba9d75157894cab166809859493abed46ea59647
 
 build:
-  skip: true  # [py<39]
+  skip: true  # [py<311]
   entry_points:
     - locan = locan.__main__:main
   script: {{ PYTHON }} -m pip install . -vv
@@ -19,7 +19,7 @@ build:
 requirements:
   host:
     - python
-    - setuptools >=64
+    - setuptools >=80
     - wheel
     - setuptools-scm >=8
     - pip
@@ -43,7 +43,7 @@ requirements:
     - scipy
     - shapely !=2.0.0,!=2.0.1
     - tifffile
-    - tomli >=1.1.0  # [py<311]
+    - tomli-w >=1.2.0
     - tqdm
     - typing-extensions
 
