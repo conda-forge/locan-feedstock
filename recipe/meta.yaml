@@ -1,5 +1,5 @@
 {% set name = "locan" %}
-{% set version = "0.22.0" %}
+{% set version = "0.23.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/locan-{{ version }}.tar.gz
-  sha256: 43c9555457d82b889b50c325ba9d75157894cab166809859493abed46ea59647
+  sha256: 27587e63a3b7f72961139e934594bf914d2deea203ec39c82be49a5a3b94d3f7
 
 build:
   skip: true  # [py<39]
@@ -19,7 +19,7 @@ build:
 requirements:
   host:
     - python
-    - setuptools >=64
+    - setuptools >=80
     - wheel
     - setuptools-scm >=8
     - pip
@@ -36,6 +36,7 @@ requirements:
     - numpy >1.20.0
     - pandas
     - protobuf >=6.31.1
+    - pydantic-settings >=2.5
     - qtpy !=2.3.0
     - ruamel.yaml
     - scikit-image
@@ -43,9 +44,9 @@ requirements:
     - scipy
     - shapely !=2.0.0,!=2.0.1
     - tifffile
-    - tomli >=1.1.0  # [py<311]
+    - tomli-w >=1.2.0
     - tqdm
-    - typing-extensions
+    - typing-extensions >=4.6
 
 test:
   imports:
